@@ -1,0 +1,12 @@
+{
+  "name": "schoenverberei",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "update-fonts": "node scripts/update-fonts.js"
+  },
+  "devDependencies": {
+    "@fontsource-variable/lora": "^5.3.0",
+    "@fontsource/inter": "^5.3.0"
+  }
+}
