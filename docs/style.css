@@ -449,7 +449,31 @@ address { font-style: normal; }
 }
 .impressum__address a:hover { color: var(--white); }
 
-/* ── Responsive ── */
+/* ── Legal pages ── */
+.legal-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+.legal-text h2 {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 500;
+  margin-top: var(--space-s);
+}
+.legal-text p {
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: var(--text);
+}
+.legal-text a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.legal-text a:hover { color: var(--accent-hover); }
+
+
 @media (max-width: 768px) {
   :root {
     --space-xl: 48px;
